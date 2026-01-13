@@ -1,0 +1,12 @@
+com\app\service\UserService.class
+com\app\controller\RegisterController.class
+com\app\service\UserServiceImpl.class
+com\app\model\Role.class
+com\app\model\User.class
+com\app\repo\UserRepository.class
+com\app\controller\WelcomeController.class
+com\app\config\SpringSecurityConfig.class
+com\app\SpringsecuritywebappApplication.class
+com\app\repo\RoleRepository.class
+com\app\service\TestPassword.class
+com\app\dto\UserRegistrationDto.class
